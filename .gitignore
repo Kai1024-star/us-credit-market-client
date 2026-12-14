@@ -1,0 +1,8 @@
+.venv/
+.env
+.quotelinks-cache/
+.treasury-downloads/
+__pycache__/
+.pytest_cache/
+dist/
+/docs/_build/
