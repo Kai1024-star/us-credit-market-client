@@ -11,6 +11,8 @@ the package into your Python environment.
 python -m pip install .
 ```
 
+The release is also available on [TestPyPI](https://test.pypi.org/project/us-credit-market-client/).
+
 ## API access
 
 Public endpoints work without an API key. If you have a Quotelinks key, set
