@@ -2,6 +2,9 @@
 
 A Python client for the [Quotelinks Credit Market Data API](https://www.quotelinks.com/api/credit-market-data/).
 
+See the [API documentation](https://us-credit-market-client.readthedocs.io/en/latest/) for
+the data-access, comparison, and reporting functions.
+
 ## Installation
 
 Use Python 3.13 or newer. From the directory containing `pyproject.toml`, install
